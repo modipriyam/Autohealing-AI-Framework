@@ -1,0 +1,4 @@
+import os
+
+MODEL_NAME = "gpt-4o-mini"
+OPENAI_API_KEY = "key"
